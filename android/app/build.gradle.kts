@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.mi_transfermovil"
+    namespace = "com.npc.mi_transfermovil"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -23,7 +23,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.mi_transfermovil"
+        applicationId = "com.npc.mi_transfermovil"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

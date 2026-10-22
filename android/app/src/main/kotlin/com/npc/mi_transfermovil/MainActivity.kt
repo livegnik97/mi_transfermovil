@@ -1,4 +1,4 @@
-package com.example.mi_transfermovil
+package com.npc.mi_transfermovil
 
 import io.flutter.embedding.android.FlutterActivity
 
