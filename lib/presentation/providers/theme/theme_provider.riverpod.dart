@@ -1,4 +1,4 @@
-import 'package:base_app/data/shared_preferences/my_shared.dart';
+import 'package:mi_transfermovil/data/shared_preferences/my_shared.dart';
 import 'package:flutter_riverpod/legacy.dart';
 
 final themeProvider = StateNotifierProvider<ThemeNotifier, int>((ref) {

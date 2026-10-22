@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
 
-import 'package:base_app/domain/enums/user_role.enum.dart';
+import 'package:mi_transfermovil/domain/enums/user_role.enum.dart';
 
 class UserEntity {
   final int id;

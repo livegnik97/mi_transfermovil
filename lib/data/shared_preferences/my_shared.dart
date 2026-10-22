@@ -2,8 +2,8 @@
 
 import 'dart:convert';
 
-import 'package:base_app/core/helpers/custom_log_print.dart';
-import 'package:base_app/data/shared_preferences/object_to_shared.dart';
+import 'package:mi_transfermovil/core/helpers/custom_log_print.dart';
+import 'package:mi_transfermovil/data/shared_preferences/object_to_shared.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 part 'my_shared_constants.dart';

@@ -1,10 +1,10 @@
 import 'package:animate_do/animate_do.dart';
-import 'package:base_app/core/helpers/keyboard_manager.dart';
-import 'package:base_app/presentation/dialogs/dialog_confirm.dart';
-import 'package:base_app/presentation/dialogs/dialog_confirm_with_text_field.dart';
-import 'package:base_app/presentation/dialogs/dialog_loading.dart';
-import 'package:base_app/presentation/widgets/cards/custom_card.dart';
-import 'package:base_app/presentation/widgets/shared/glass_morphism_widget.dart';
+import 'package:mi_transfermovil/core/helpers/keyboard_manager.dart';
+import 'package:mi_transfermovil/presentation/dialogs/dialog_confirm.dart';
+import 'package:mi_transfermovil/presentation/dialogs/dialog_confirm_with_text_field.dart';
+import 'package:mi_transfermovil/presentation/dialogs/dialog_loading.dart';
+import 'package:mi_transfermovil/presentation/widgets/cards/custom_card.dart';
+import 'package:mi_transfermovil/presentation/widgets/shared/glass_morphism_widget.dart';
 import 'package:flutter/material.dart';
 
 import '../extensions/custom_context.dart';

@@ -1,4 +1,4 @@
-import 'package:base_app/presentation/widgets/cards/custom_card.dart';
+import 'package:mi_transfermovil/presentation/widgets/cards/custom_card.dart';
 import 'package:flutter/material.dart';
 
 class CustomSnackbar {

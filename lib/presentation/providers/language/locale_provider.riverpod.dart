@@ -1,7 +1,7 @@
 import 'dart:ui';
 
-import 'package:base_app/data/shared_preferences/my_shared.dart';
-import 'package:base_app/l10n/l10n.dart';
+import 'package:mi_transfermovil/data/shared_preferences/my_shared.dart';
+import 'package:mi_transfermovil/l10n/l10n.dart';
 import 'package:flutter_riverpod/legacy.dart';
 
 final localeProvider = StateNotifierProvider<LocaleNotifier, LocaleState>((

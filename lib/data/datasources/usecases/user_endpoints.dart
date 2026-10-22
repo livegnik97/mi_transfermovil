@@ -1,8 +1,8 @@
-import 'package:base_app/data/dio/custom_dio_error.dart';
-import 'package:base_app/data/dio/custom_response.dart';
-import 'package:base_app/data/datasources/models/user_model.dart';
-import 'package:base_app/domain/entities/user_entity.dart';
-import 'package:base_app/domain/repositories/remote/usecases/user_remote_repository.dart';
+import 'package:mi_transfermovil/data/dio/custom_dio_error.dart';
+import 'package:mi_transfermovil/data/dio/custom_response.dart';
+import 'package:mi_transfermovil/data/datasources/models/user_model.dart';
+import 'package:mi_transfermovil/domain/entities/user_entity.dart';
+import 'package:mi_transfermovil/domain/repositories/remote/usecases/user_remote_repository.dart';
 
 import '../../dio/my_dio.dart';
 

@@ -1,9 +1,9 @@
-import 'package:base_app/core/constants/constants.dart';
-import 'package:base_app/core/extensions/custom_context.dart';
-import 'package:base_app/l10n/app_localizations.dart';
-import 'package:base_app/l10n/l10n.dart';
-import 'package:base_app/presentation/providers/language/locale_provider.riverpod.dart';
-import 'package:base_app/presentation/widgets/buttons/custom_filled_button.dart';
+import 'package:mi_transfermovil/core/constants/constants.dart';
+import 'package:mi_transfermovil/core/extensions/custom_context.dart';
+import 'package:mi_transfermovil/l10n/app_localizations.dart';
+import 'package:mi_transfermovil/l10n/l10n.dart';
+import 'package:mi_transfermovil/presentation/providers/language/locale_provider.riverpod.dart';
+import 'package:mi_transfermovil/presentation/widgets/buttons/custom_filled_button.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';

@@ -1,5 +1,5 @@
-import 'package:base_app/core/constants/constants.dart';
-import 'package:base_app/data/shared_preferences/my_shared.dart';
+import 'package:mi_transfermovil/core/constants/constants.dart';
+import 'package:mi_transfermovil/data/shared_preferences/my_shared.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:socket_io_client/socket_io_client.dart' as io;
 

@@ -1,4 +1,4 @@
-import 'package:base_app/data/dio/custom_response.dart';
+import 'package:mi_transfermovil/data/dio/custom_response.dart';
 
 abstract class AuthRemoteRepository {
   Future<CustomResponse<String>> login({

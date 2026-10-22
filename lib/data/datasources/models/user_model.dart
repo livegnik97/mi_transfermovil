@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:base_app/core/helpers/dynamic_parse.dart';
-import 'package:base_app/domain/entities/user_entity.dart';
-import 'package:base_app/domain/enums/user_role.enum.dart';
+import 'package:mi_transfermovil/core/helpers/dynamic_parse.dart';
+import 'package:mi_transfermovil/domain/entities/user_entity.dart';
+import 'package:mi_transfermovil/domain/enums/user_role.enum.dart';
 
 class UserModel {
   final int id;

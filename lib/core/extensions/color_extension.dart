@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:base_app/core/extensions/double_utils.dart';
+import 'package:mi_transfermovil/core/extensions/double_utils.dart';
 
 extension ColorExtension on Color {
   Color withOpacity2(double opacity) {

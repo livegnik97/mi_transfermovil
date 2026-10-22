@@ -1,4 +1,4 @@
-import 'package:base_app/l10n/app_localizations.dart';
+import 'package:mi_transfermovil/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 
 import '../constants/constants.dart';

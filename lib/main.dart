@@ -1,12 +1,7 @@
-import 'package:base_app/core/helpers/theme_utils.dart';
-import 'package:base_app/core/router/router.dart';
-import 'package:base_app/core/theme/app_theme.dart';
-import 'package:base_app/l10n/app_localizations.dart';
-import 'package:base_app/presentation/providers/language/locale_provider.riverpod.dart';
-import 'package:base_app/presentation/providers/theme/theme_provider.riverpod.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:mi_transfermovil/presentation/providers/language/locale_provider.riverpod.dart';
 
 //* cambio de idioma
 //? Nota: este archivo se genera luego de compilar

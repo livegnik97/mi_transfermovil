@@ -1,6 +1,6 @@
-import 'package:base_app/core/extensions/list_utils.dart';
-import 'package:base_app/core/extensions/string_utils.dart';
-import 'package:base_app/presentation/widgets/buttons/custom_icon_button.dart';
+import 'package:mi_transfermovil/core/extensions/list_utils.dart';
+import 'package:mi_transfermovil/core/extensions/string_utils.dart';
+import 'package:mi_transfermovil/presentation/widgets/buttons/custom_icon_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_debouncer/flutter_debouncer.dart';
 import 'package:flutter_typeahead/flutter_typeahead.dart';

@@ -1,8 +1,8 @@
 import 'package:auto_size_text/auto_size_text.dart';
-import 'package:base_app/core/extensions/custom_context.dart';
-import 'package:base_app/l10n/app_localizations.dart';
-import 'package:base_app/presentation/widgets/buttons/custom_filled_button.dart';
-import 'package:base_app/presentation/widgets/buttons/custom_outlined_button.dart';
+import 'package:mi_transfermovil/core/extensions/custom_context.dart';
+import 'package:mi_transfermovil/l10n/app_localizations.dart';
+import 'package:mi_transfermovil/presentation/widgets/buttons/custom_filled_button.dart';
+import 'package:mi_transfermovil/presentation/widgets/buttons/custom_outlined_button.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 

@@ -1,7 +1,7 @@
-import 'package:base_app/core/constants/constants.dart';
-import 'package:base_app/domain/repositories/remote/remote_repository.dart';
-import 'package:base_app/domain/repositories/remote/usecases/auth_remote_repository.dart';
-import 'package:base_app/domain/repositories/remote/usecases/user_remote_repository.dart';
+import 'package:mi_transfermovil/core/constants/constants.dart';
+import 'package:mi_transfermovil/domain/repositories/remote/remote_repository.dart';
+import 'package:mi_transfermovil/domain/repositories/remote/usecases/auth_remote_repository.dart';
+import 'package:mi_transfermovil/domain/repositories/remote/usecases/user_remote_repository.dart';
 
 import '../dio/my_dio.dart';
 import 'usecases/auth_endpoints.dart';

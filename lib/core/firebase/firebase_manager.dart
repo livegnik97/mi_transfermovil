@@ -1,8 +1,8 @@
-import 'package:base_app/core/firebase/firebase_options.dart';
-import 'package:base_app/core/firebase/local_notifications.dart';
-import 'package:base_app/core/helpers/custom_log_print.dart';
-import 'package:base_app/core/helpers/dynamic_parse.dart';
-import 'package:base_app/data/shared_preferences/my_shared.dart';
+import 'package:mi_transfermovil/core/firebase/firebase_options.dart';
+import 'package:mi_transfermovil/core/firebase/local_notifications.dart';
+import 'package:mi_transfermovil/core/helpers/custom_log_print.dart';
+import 'package:mi_transfermovil/core/helpers/dynamic_parse.dart';
+import 'package:mi_transfermovil/data/shared_preferences/my_shared.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';

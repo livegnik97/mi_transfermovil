@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:base_app/core/firebase/firebase_manager.dart';
-import 'package:base_app/core/helpers/custom_log_print.dart';
-import 'package:base_app/presentation/providers/conectivity_status/connectivity_status_provider.riverpod.dart';
-import 'package:base_app/presentation/providers/socketio/socketio_provider.dart';
+import 'package:mi_transfermovil/core/firebase/firebase_manager.dart';
+import 'package:mi_transfermovil/core/helpers/custom_log_print.dart';
+import 'package:mi_transfermovil/presentation/providers/conectivity_status/connectivity_status_provider.riverpod.dart';
+import 'package:mi_transfermovil/presentation/providers/socketio/socketio_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/legacy.dart';

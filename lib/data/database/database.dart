@@ -1,7 +1,3 @@
+import 'package:mi_transfermovil/domain/repositories/local/local_repository.dart';
 
-
-import 'package:base_app/domain/repositories/local/local_repository.dart';
-
-class Database extends LocalRepository {
-
-}
+class Database extends LocalRepository {}

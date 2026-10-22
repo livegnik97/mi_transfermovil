@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:base_app/core/extensions/double_utils.dart';
+import 'package:mi_transfermovil/core/extensions/double_utils.dart';
 
 extension IntUtils on int {
   int toNegative() {

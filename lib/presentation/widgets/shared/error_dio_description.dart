@@ -1,8 +1,8 @@
 // ignore_for_file: equal_elements_in_set
 
 import 'package:auto_size_text/auto_size_text.dart';
-import 'package:base_app/core/extensions/custom_context.dart';
-import 'package:base_app/core/helpers/clipboard_manager.dart';
+import 'package:mi_transfermovil/core/extensions/custom_context.dart';
+import 'package:mi_transfermovil/core/helpers/clipboard_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:dio/dio.dart';
 

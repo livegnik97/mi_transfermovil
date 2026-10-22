@@ -1,7 +1,7 @@
 import 'dart:convert';
-import 'package:base_app/core/firebase/firebase_manager.dart';
-import 'package:base_app/core/helpers/dynamic_parse.dart';
-import 'package:base_app/data/shared_preferences/my_shared.dart';
+import 'package:mi_transfermovil/core/firebase/firebase_manager.dart';
+import 'package:mi_transfermovil/core/helpers/dynamic_parse.dart';
+import 'package:mi_transfermovil/data/shared_preferences/my_shared.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
 Future<void> selectNotification(NotificationResponse noti) async {

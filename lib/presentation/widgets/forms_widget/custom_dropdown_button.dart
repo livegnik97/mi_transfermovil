@@ -1,6 +1,6 @@
-import 'package:base_app/core/constants/constants.dart';
-import 'package:base_app/core/extensions/custom_context.dart';
-import 'package:base_app/presentation/widgets/containers/custom_container.dart';
+import 'package:mi_transfermovil/core/constants/constants.dart';
+import 'package:mi_transfermovil/core/extensions/custom_context.dart';
+import 'package:mi_transfermovil/presentation/widgets/containers/custom_container.dart';
 import 'package:flutter/material.dart';
 
 class CustomDropdownButton<T> extends StatelessWidget {

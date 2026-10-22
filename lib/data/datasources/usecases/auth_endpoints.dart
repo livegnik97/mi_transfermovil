@@ -1,9 +1,9 @@
-import 'package:base_app/core/firebase/firebase_manager.dart';
-import 'package:base_app/data/dio/custom_dio_error.dart';
-import 'package:base_app/data/dio/custom_response.dart';
-import 'package:base_app/data/dio/my_dio.dart';
-import 'package:base_app/data/shared_preferences/my_shared.dart';
-import 'package:base_app/domain/repositories/remote/usecases/auth_remote_repository.dart';
+import 'package:mi_transfermovil/core/firebase/firebase_manager.dart';
+import 'package:mi_transfermovil/data/dio/custom_dio_error.dart';
+import 'package:mi_transfermovil/data/dio/custom_response.dart';
+import 'package:mi_transfermovil/data/dio/my_dio.dart';
+import 'package:mi_transfermovil/data/shared_preferences/my_shared.dart';
+import 'package:mi_transfermovil/domain/repositories/remote/usecases/auth_remote_repository.dart';
 
 class AuthEndpoints extends AuthRemoteRepository {
   final MyDio _myDio;

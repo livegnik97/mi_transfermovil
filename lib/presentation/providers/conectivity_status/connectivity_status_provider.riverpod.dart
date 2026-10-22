@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:base_app/core/helpers/connectivity_status.dart';
+import 'package:mi_transfermovil/core/helpers/connectivity_status.dart';
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter_riverpod/legacy.dart';
 

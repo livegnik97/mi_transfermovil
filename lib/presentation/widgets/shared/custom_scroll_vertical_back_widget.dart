@@ -1,6 +1,6 @@
-import 'package:base_app/core/extensions/color_extension.dart';
-import 'package:base_app/core/extensions/custom_context.dart';
-import 'package:base_app/core/extensions/double_utils.dart';
+import 'package:mi_transfermovil/core/extensions/color_extension.dart';
+import 'package:mi_transfermovil/core/extensions/custom_context.dart';
+import 'package:mi_transfermovil/core/extensions/double_utils.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 

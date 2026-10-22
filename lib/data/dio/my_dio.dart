@@ -2,11 +2,11 @@
 
 import 'dart:convert';
 
-import 'package:base_app/core/constants/constants.dart';
-import 'package:base_app/core/helpers/custom_log_print.dart';
-import 'package:base_app/data/dio/custom_dio_error.dart';
-import 'package:base_app/presentation/widgets/shared/error_dio_description.dart';
-import 'package:base_app/main.dart';
+import 'package:mi_transfermovil/core/constants/constants.dart';
+import 'package:mi_transfermovil/core/helpers/custom_log_print.dart';
+import 'package:mi_transfermovil/data/dio/custom_dio_error.dart';
+import 'package:mi_transfermovil/presentation/widgets/shared/error_dio_description.dart';
+import 'package:mi_transfermovil/main.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 

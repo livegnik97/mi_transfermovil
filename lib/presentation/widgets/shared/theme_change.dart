@@ -1,5 +1,5 @@
-import 'package:base_app/core/extensions/custom_context.dart';
-import 'package:base_app/presentation/providers/theme/theme_provider.riverpod.dart';
+import 'package:mi_transfermovil/core/extensions/custom_context.dart';
+import 'package:mi_transfermovil/presentation/providers/theme/theme_provider.riverpod.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
