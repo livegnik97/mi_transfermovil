@@ -158,7 +158,7 @@ extension CustomContext on BuildContext {
   void popUntilCurrentPage() {
     try {
       while (isThisPageCurrentlyVisible == false) {
-        pop();
+        Navigator.of(this).pop();
       }
     } catch (_) {}
   }
