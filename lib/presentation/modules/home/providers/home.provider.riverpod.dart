@@ -2,11 +2,21 @@ import 'dart:async';
 
 import 'package:mi_transfermovil/core/firebase/firebase_manager.dart';
 import 'package:mi_transfermovil/core/helpers/custom_log_print.dart';
+import 'package:mi_transfermovil/domain/enums/bank_agency.enum.dart';
+import 'package:mi_transfermovil/domain/enums/currency.enum.dart';
 import 'package:mi_transfermovil/presentation/providers/conectivity_status/connectivity_status_provider.riverpod.dart';
 import 'package:mi_transfermovil/presentation/providers/socketio/socketio_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/legacy.dart';
+
+//* Banco seleccionado en el home (para autenticación §5.1)
+final selectedBankProvider = StateProvider<BankAgencyEnum?>((ref) => null);
+
+//* Moneda seleccionada en el home (sub-opción de consulta §5.2)
+final selectedCurrencyProvider = StateProvider<CurrencyEnum?>(
+  (ref) => CurrencyEnum.cup,
+);
 
 final homeProvider = StateNotifierProvider.autoDispose<HomeNotifier, HomeState>(
   (ref) {
