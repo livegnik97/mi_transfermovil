@@ -1,6 +1,8 @@
 import 'package:flutter_phone_direct_caller/flutter_phone_direct_caller.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mi_transfermovil/core/constants/iconly/iconly_bold.dart';
+import 'package:mi_transfermovil/core/extensions/color_extension.dart';
+import 'package:mi_transfermovil/core/extensions/custom_context.dart';
 import 'package:mi_transfermovil/core/helpers/custom_log_print.dart';
 import 'package:mi_transfermovil/core/helpers/custom_snackbar.dart';
 import 'package:mi_transfermovil/core/helpers/dialog_manager.dart';
@@ -54,10 +56,14 @@ class HomePage extends ConsumerWidget {
                     left: 8,
                     right: 8,
                     child: Container(
-                      color: Colors.white.withOpacity(0.8),
+                      decoration: BoxDecoration(
+                        color: context.surface.withOpacity2(0.8),
+                        borderRadius: BorderRadius.circular(50),
+                      ),
+                      clipBehavior: Clip.hardEdge,
                       child: ClipRect(
                         child: GlassMorphismWidget(
-                          blur: 10,
+                          blur: 2,
                           child: Row(
                             children: [
                               CustomBottomNavigationBarItem(
@@ -197,9 +203,9 @@ class CustomBottomNavigationBarItem extends StatelessWidget {
             child: Column(
               spacing: 2,
               children: <Widget>[
-                Icon(icon), 
-                Text(label)
-                ],
+                Icon(icon, color: isCurrent ? context.primary : null),
+                Text(label),
+              ],
             ),
           ),
         ),
