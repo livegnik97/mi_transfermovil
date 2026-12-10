@@ -59,6 +59,7 @@ class AppTheme {
     // );
     final theme = ThemeData(
       useMaterial3: true,
+      fontFamily: 'DMSans',
       colorScheme: ColorScheme.fromSeed(
         seedColor: primaryBase,
         dynamicSchemeVariant: dynamicSchemeVariant,

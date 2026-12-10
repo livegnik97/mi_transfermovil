@@ -1,8 +1,11 @@
 import 'package:flutter_phone_direct_caller/flutter_phone_direct_caller.dart';
+import 'package:go_router/go_router.dart';
+import 'package:mi_transfermovil/core/constants/iconly/iconly_bold.dart';
 import 'package:mi_transfermovil/core/helpers/custom_log_print.dart';
 import 'package:mi_transfermovil/core/helpers/custom_snackbar.dart';
 import 'package:mi_transfermovil/core/helpers/dialog_manager.dart';
 import 'package:mi_transfermovil/core/helpers/ussd_code_builder.dart';
+import 'package:mi_transfermovil/core/theme/banking_colors.dart';
 import 'package:mi_transfermovil/domain/enums/bank_agency.enum.dart';
 import 'package:mi_transfermovil/domain/enums/currency.enum.dart';
 import 'package:mi_transfermovil/presentation/modules/home/providers/home.provider.riverpod.dart';
@@ -12,13 +15,16 @@ import 'package:mi_transfermovil/presentation/widgets/buttons/custom_filled_butt
 import 'package:mi_transfermovil/presentation/widgets/buttons/custom_outlined_button.dart';
 import 'package:mi_transfermovil/presentation/widgets/forms_widget/custom_dropdown_button.dart';
 import 'package:mi_transfermovil/presentation/widgets/shared/custom_appbar.dart';
+import 'package:mi_transfermovil/presentation/widgets/shared/glass_morphism_widget.dart';
 import 'package:mi_transfermovil/presentation/widgets/shared/theme_change.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 class HomePage extends ConsumerWidget {
-  const HomePage({super.key});
+  const HomePage({super.key, required this.navigationShell});
+
+  final StatefulNavigationShell navigationShell;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -38,65 +44,69 @@ class HomePage extends ConsumerWidget {
         ),
         Expanded(
           child: Scaffold(
-            appBar: CustomAppbar(
-              context,
-              title: 'Transfermóvil',
-              actions: [ThemeChangeWidget()],
-            ),
+            backgroundColor: BankingColors.bgColor(context),
             body: SafeArea(
-              child: SingleChildScrollView(
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 16.0),
-                  child: SizedBox(
-                    width: double.infinity,
-                    child: Column(
-                      spacing: 8,
-                      children: <Widget>[
-                        SizedBox(height: 8),
-                        //* Banco (§2: IDs 01–05, 08)
-                        CustomDropdownButton<BankAgencyEnum>(
-                          items: BankAgencyEnum.values,
-                          value: selectedBank,
-                          hint: 'Selecciona un banco',
-                          itemBuilder: (bank) =>
-                              Text('${bank.name} (${bank.abbreviation})'),
-                          onChanged: (bank) =>
-                              ref.read(selectedBankProvider.notifier).state =
-                                  bank,
+              child: Stack(
+                children: [
+                  Positioned.fill(child: navigationShell),
+                  Positioned(
+                    bottom: 24,
+                    left: 8,
+                    right: 8,
+                    child: Container(
+                      color: Colors.white.withOpacity(0.8),
+                      child: ClipRect(
+                        child: GlassMorphismWidget(
+                          blur: 10,
+                          child: Row(
+                            children: [
+                              CustomBottomNavigationBarItem(
+                                icon: IconlyBold.Home,
+                                label: 'Inicio',
+                                isCurrent: navigationShell.currentIndex == 0,
+                                isExpanded: true,
+                                onTap: () => goToIndex(0),
+                              ),
+                              CustomBottomNavigationBarItem(
+                                icon: IconlyBold.Wallet,
+                                label: 'Cartera',
+                                isCurrent: navigationShell.currentIndex == 1,
+                                isExpanded: true,
+                                onTap: () => goToIndex(1),
+                              ),
+                              CustomBottomNavigationBarItem(
+                                icon: IconlyBold.Chart,
+                                label: 'Stats',
+                                isCurrent: navigationShell.currentIndex == 2,
+                                isExpanded: true,
+                                onTap: () => goToIndex(2),
+                              ),
+                              CustomBottomNavigationBarItem(
+                                icon: IconlyBold.Profile,
+                                label: 'Perfil',
+                                isCurrent: navigationShell.currentIndex == 3,
+                                isExpanded: true,
+                                onTap: () => goToIndex(3),
+                              ),
+                            ],
+                          ),
                         ),
-                        CustomFilledButton(
-                          label: 'Autenticarme',
-                          icon: Icons.lock_outline,
-                          onPressed: () => _authenticate(context, ref),
-                        ),
-                        //* Moneda (§5.2: sub-opción 1/2)
-                        CustomDropdownButton<CurrencyEnum>(
-                          items: CurrencyEnum.values,
-                          value: selectedCurrency,
-                          hint: 'Selecciona la moneda',
-                          itemBuilder: (currency) =>
-                              Text('${currency.name} (${currency.symbol})'),
-                          onChanged: (currency) =>
-                              ref
-                                      .read(selectedCurrencyProvider.notifier)
-                                      .state =
-                                  currency,
-                        ),
-                        CustomOutlinedButton(
-                          label: 'Consultar saldo',
-                          icon: Icons.account_balance_wallet_outlined,
-                          onPressed: () => _checkBalance(context, ref),
-                        ),
-                        SizedBox(height: 8),
-                      ],
+                      ),
                     ),
                   ),
-                ),
+                ],
               ),
             ),
           ),
         ),
       ],
+    );
+  }
+
+  void goToIndex(int index) {
+    navigationShell.goBranch(
+      index,
+      initialLocation: index == navigationShell.currentIndex,
     );
   }
 
@@ -151,7 +161,49 @@ class HomePage extends ConsumerWidget {
       }
     } on PlatformException catch (e) {
       if (!context.mounted) return;
-      CustomSnackbar.showCustom(context, text: e.message ?? 'Error (${e.code})');
+      CustomSnackbar.showCustom(
+        context,
+        text: e.message ?? 'Error (${e.code})',
+      );
     }
+  }
+}
+
+class CustomBottomNavigationBarItem extends StatelessWidget {
+  const CustomBottomNavigationBarItem({
+    super.key,
+    required this.icon,
+    required this.label,
+    required this.isCurrent,
+    required this.isExpanded,
+    required this.onTap,
+  });
+
+  final IconData icon;
+  final String label;
+  final bool isCurrent;
+  final bool isExpanded;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Expanded(
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.all(8.0),
+            child: Column(
+              spacing: 2,
+              children: <Widget>[
+                Icon(icon), 
+                Text(label)
+                ],
+            ),
+          ),
+        ),
+      ),
+    );
   }
 }

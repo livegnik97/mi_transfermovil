@@ -7,8 +7,16 @@ class RouterPath {
   static const String LOGIN_PAGE = '/login';
   static const String FORGOT_PASSWORD_PAGE = '/forgot_password';
 
-  //* home_routes
+  //* home_routes (shell banking: 4 pestañas)
   static const String HOME_PAGE = '/home';
+  static const String WALLET_PAGE = '/wallet';
+  static const String STATS_PAGE = '/stats';
+  static const String PROFILE_PAGE = '/profile';
+
+  //* home_routes (secundarias)
+  static const String SEND_MONEY_PAGE = '/send_money';
+  static const String ADD_CARD_PAGE = '/add_card';
+  static const String USSD_PAGE = '/ussd';
 
   //* settings_routes
   static const String SETTINGS_PAGE = '/settings';
